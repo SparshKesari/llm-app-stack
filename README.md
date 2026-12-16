@@ -207,6 +207,7 @@ We also included [Perplexity and Cursor.sh prompts](#formatting-prompt-templates
 | [OctoML](https://octoml.ai/) | A compute service that allows users to run, tune, and scale generative models |
 | [Baseten](https://baseten.co/) | A inference service that allows users to deploy, serve, and scale custom and open-source models |
 | [E2B](https://github.com/e2b-dev/e2b) | Secure sandboxed cloud environments made for AI agents and AI apps |
+| [TestMu Embody](https://www.testmuai.com/embody/) | An agent sandbox where AI agents lease real machines by the minute over MCP: macOS with Xcode, iOS Simulator, Linux desktop, Android emulator and real phones |
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
 
